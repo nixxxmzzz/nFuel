@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Station Essence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="display:none;">
+
+    <!-- FOND NOIR SEMI-TRANSPARENT -->
+    <div id="fuel-background">
+
+        <!-- PANNEAU NUI -->
+        <div id="fuel-container">
+            <h1>Remplissage du véhicule</h1>
+
+            <p>Choisissez la quantité d'essence :</p>
+            <input type="range" id="fuelRange" min="1" max="100" value="10">
+
+            <div id="fuelInfo">
+                <span id="fuelValue">10 L</span> - <span id="fuelPrice">0 $</span>
+            </div>
+
+            <div class="btn-container">
+                <button id="confirm">Valider</button>
+                <button id="cancel">Annuler</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

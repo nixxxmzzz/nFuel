@@ -1,0 +1,87 @@
+/* Réinitialisation */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+/* Le fond noir qui apparaît uniquement quand le NUI est ouvert */
+#fuel-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none; /* Masqué par défaut */
+    
+    /* Ces 3 lignes CENTRENT le menu */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Conteneur du menu */
+#fuel-container {
+    background: rgba(28, 28, 28, 0.95);
+    padding: 25px 30px;
+    border-radius: 12px;
+    width: 360px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+/* Titres */
+h1 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Slider */
+input[type="range"] {
+    width: 100%;
+    margin: 15px 0;
+    -webkit-appearance: none;
+    height: 8px;
+    border-radius: 5px;
+    background: #555;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #f1c40f;
+    cursor: pointer;
+}
+
+/* Valeur slider */
+#fuelValue {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Boutons */
+button {
+    width: 100%;
+    padding: 12px 0;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+}
+
+#confirm {
+    background: #27ae60;
+}
+
+#cancel {
+    background: #c0392b;
+}
